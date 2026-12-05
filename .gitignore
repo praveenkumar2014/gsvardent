@@ -11,3 +11,10 @@ coverage
 .DS_Store
 .vercel
 tsconfig.tsbuildinfo
+
+# GuideSoft Secret Safety
+*.pem
+*.key
+node_modules/
+!.env.example
+!.env.production.example
